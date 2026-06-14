@@ -3,48 +3,54 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>VPlay</title>
+<title>VPlay V2</title>
+
 <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<header>
-    <h1>🎮 VPlay</h1>
-    <p>Play. Compete. Enjoy.</p>
-</header>
+<div id="app">
 
-<div class="games">
+  <!-- LEFT PANEL -->
+  <div id="leftPanel">
 
-    <div class="card" onclick="showGame('guess')">
-        🎯 Guess The Number
+    <!-- TOP CONTROLS -->
+    <div id="topBar">
+      <button onclick="backToMenu()">🏠 Menu</button>
+      <button onclick="restartGame()">🔄 Restart</button>
+      <button onclick="toggleFullScreen()">⛶ Fullscreen</button>
     </div>
 
-    <div class="card" onclick="showGame('rps')">
-        🪨 Rock Paper Scissors
+    <!-- GAME AREA -->
+    <div id="gameArea">
+      <h2>🎮 Welcome to VPlay V2</h2>
+      <p>Select a game from the right panel</p>
     </div>
 
-    <div class="card" onclick="showGame('ttt')">
-        ❌ Tic-Tac-Toe
+    <!-- GAME INFO -->
+    <div id="gameInfo">
+      <p id="gameDesc">No game selected</p>
+      <p>👨‍💻 Publisher: Vidhesh</p>
     </div>
 
-    <div class="card" onclick="showGame('reflex')">
-        ⚡ Reflex Test
-    </div>    
-    <div class="card" onclick="showGame('memory')">
-    🧠 Memory Match   
-    </div>
+  </div>
+
+  <!-- RIGHT PANEL -->
+  <div id="rightPanel">
+
+    <h3 style="color:white; text-align:center;">🎮 Games</h3>
+
+    <div class="card" onclick="showGame('guess')">🎯 Guess The Number</div>
+    <div class="card" onclick="showGame('rps')">🪨 Rock Paper Scissors</div>
+    <div class="card" onclick="showGame('ttt')">❌ Tic Tac Toe</div>
+    <div class="card" onclick="showGame('reflex')">⚡ Reflex Test</div>
+    <div class="card" onclick="showGame('memory')">🧠 Memory Match</div>
+    <div class="card" onclick="showGame('snake')">🐍 Snake Game</div>
+
+  </div>
 
 </div>
-
-<div id="gameArea">
-
-    <h2>Select a game to play</h2>
-
-</div>
-
-<footer>
-    🚀 Built by Vidhesh
-</footer>
 
 <script src="script.js"></script>
 </body>
